@@ -20,9 +20,10 @@ Open `index.html` in a browser. No build step and no dependencies: plain WebGL 1
 - **WASD / arrow keys:** move · **Shift:** sprint · **P:** pause
 - Press and hold on the game view to walk toward the pointer (works on touch screens)
 - The Inspector panel tunes detection range, attack range and enemy speed live
+- Toggles for range rings, night lighting and rain
 
 ## Notes
 
-All pixel art is original and drawn procedurally in code at load time.
+All pixel art is original, drawn procedurally in code at load time in a lush top-down 16-bit style: cliffs, waterfalls, blossom trees, day/night lighting and optional rain.
 
 Author: Kaiuf M · B.E. CSE (AI & ML), Rathinam Technical Campus
